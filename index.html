@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="stylesheet" href="/style.css">
+  </head>
+
+  <body>
+    
+<div class="letter-container" id="home">
+  <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+  <h1>This was stressful.</h1>
+  <p class="subtitle">Less gooo baybee.</p>
+
+  <div class="envelope" id="envelope">
+    <div class="flap"></div>
+    <div class="seal">♥</div>
+    <div class="paper"></div>
+  </div>
+
+  <!-- SPOTIFY PLAYER -->
+  <div class="music-player">
+    <p class="music-caption">Before you open this... ♡</p>
+
+    <iframe
+      style="border-radius:12px"
+      src="https://open.spotify.com/embed/track/2KhrPRV0V1FS2l4eQMJUWt?utm_source=generator"
+      width="100%"
+      height="152"
+      frameborder="0"
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+      loading="lazy">
+    </iframe>
+  </div>
+
+
+
+  <button id="openLetter">Break the seal</button>
+
+  <section class="letter hidden" id="letter">
+    <p class="eyebrow">TO MAH HANDSOME BOII</p>
+    <h2>Dear Alex,</h2>
+    <p>
+      Haiiii baybeeee,guess what madness I be doin,      Honestlyy menno too inno. Anywayyssss
+    </p>
+    <p>
+      I made you a little adventure instead.
+      Something to remind you that you're appreciated,
+      thought about, and perhaps a little spoiled.
+    </p>
+    <p class="signature">With plenty plenty love, ♡</p>
+    <button id="continue">Continue the adventure</button>
+ 
+  </section>
+
+  <!-- CHAPTER TWO -->
+  <section class="chapter hidden" id="chapter2">
+
+    <p class="eyebrow">CHAPTER II · THE LITTLE THINGS</p>
+
+    <h2>It's the details, darling.</h2>
+
+    <p class="chapter-intro">
+      I have a few things to tell you.
+      But naturally, I'm not making it that easy.
+    </p>
+
+    <p class="instruction">
+      Choose a heart. Go on, be curious.
+    </p>
+
+    <div class="heart-grid">
+
+      <button class="secret-heart" data-secret="0">
+        ♡
+        <span>01</span>
+      </button>
+
+      <button class="secret-heart" data-secret="1">
+        ♡
+        <span>02</span>
+      </button>
+
+      <button class="secret-heart" data-secret="2">
+        ♡
+        <span>03</span>
+      </button>
+
+    </div>
+
+    <div class="secret-message hidden" id="secretMessage">
+      <p class="eyebrow">A SECRET FOR YOU</p>
+      <p id="secretText"></p>
+    </div>
+
+    <p class="progress-text" id="progressText">
+      0 of 3 secrets discovered.
+    </p>
+
+    <button id="nextChapter" disabled>
+      Unlock the next chapter
+    </button>
+
+ 
+  </section>
+
+  <!-- CHAPTER THREE -->
+  <section class="chapter hidden" id="chapter3">
+
+    <p class="eyebrow">CHAPTER III · A LITTLE TEST</p>
+
+    <h2>How well do you know us?</h2>
+
+    <p class="chapter-intro">
+      Three little questions. No pressure.
+      Although I will be judging your answers.
+      Affectionately, of course.
+    </p>
+
+    <div class="quiz-card">
+
+      <p class="eyebrow">QUESTION 01</p>
+      <h3>What's my favourite kind of moment with you?</h3>
+
+      <div class="answer-list">
+        <button class="answer" data-question="0">
+          The random conversations
+        </button>
+
+        <button class="answer" data-question="0">
+          The carrr
+        </button>
+
+        <button class="answer" data-question="0">
+          The quiet little moments
+        </button>
+      </div>
+
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-card">
+
+      <p class="eyebrow">QUESTION 02</p>
+      <h3>What do I appreciate most about you?</h3>
+
+      <div class="answer-list">
+        <button class="answer" data-question="1">
+          Your personality
+        </button>
+
+        <button class="answer" data-question="1">
+          The way you make me smile
+        </button>
+
+        <button class="answer" data-question="1">
+          Your patience 
+        </button>
+      </div>
+
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-card">
+
+      <p class="eyebrow">QUESTION 03</p>
+      <h3>What's the catch to receiving this letter?</h3>
+
+      <div class="answer-list">
+        <button class="answer" data-question="2">
+          There is no catch.
+        </button>
+
+        <button class="answer" data-question="2">
+          I get unlimited kisses cause me and chat just crashed out cause of a bracket.
+        </button>
+
+        <button class="answer" data-question="2">
+          I owe you affection.
+        </button>
+      </div>
+
+      <p class="feedback"></p>
+    </div>
+
+    <p id="quizProgress" class="progress-text">
+      0 of 3 questions answered.
+    </p>
+
+    <div id="confession" class="secret-message hidden">
+      <p class="eyebrow">A LITTLE CONFESSION</p>
+
+      <h2>Now, between you and me...</h2>
+
+      <p>
+        I don't think you realise how easily you can
+        become someone's favourite thought.
+      </p>
+
+      <p>
+        I like the little things. The conversations,
+        the laughter, the teasing, the unexpected moments.
+        I like having someone who makes everything feel calm and easy except when them ragebaiting mee.
+      </p>
+
+      <p>
+        And if I'm being honest, I wouldn't mind
+        making a whole lot more memories with you inno ngl.
+      </p>
+
+      <p class="signature">Yours disrespectfully, ♡</p>
+
+      <button id="finalButton">
+        I think there's more... 
+      </button>
+    </div>
+
+  </section>
+
+  
+<section class="chapter hidden" id="finalChapter">
+
+  <p class="chapter-label">THE LAST PAGE ♡</p>
+
+  <h1>And, one last thing...</h1>
+
+  <div class="final-letter">
+    <p>
+      I don't think you realise how much I love you inno, ik i suck at showing it sometimess.
+    </p>
+
+    <p>
+      Somewhere between the conversations, the laughter,
+      the little annoyances and all the moments in between,
+      you became someone I'm genuinely greatful to have.
+    </p>
+
+    <p>
+      I'm not always the best at saying everything I feel,
+      but I hope this little corner of the internet reminds
+      you that you're appreciated more than you know.
+    </p>
+
+    <p>
+      And don't let this inflate your ego too much.
+      You does still vex me and aggravate my soul at times  ♡
+    </p>
+  </div>
+
+  <button id="surpriseButton">
+    P.S. There's something else...
+  </button>
+
+  <p id="surpriseMessage" class="hidden">
+    Congratulations. You've officially become one of my
+    favourite plot twists. If you make fun of me and my stuggles of this thingyy i gonna crash df out. Mwah, I love you though. ♥
+  </p>
+
+</section>
+
+
+
+
+
+    <script src="/script.js"></script>
+  </body>
+
+</html>
